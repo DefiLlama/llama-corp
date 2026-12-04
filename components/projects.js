@@ -1,28 +1,26 @@
 import React from "react";
-import Link from "next/link";
 import Image from "next/image";
-import imageLoader from "./imageLoader";
 import ArrowLink from "./arrowLink";
 
 function Card({ title, description, logo, href }) {
   return (
     <>
       <div className="container">
-        <Link href={href}>
-          <a target="_blank">
-            <div className="header">
-              <Image loader={imageLoader} alt={`${title} logo`} {...logo} />
-            </div>
-          </a>
-        </Link>
-        <Link href={href}>
-          <a target="_blank">
-            <div className="content">
-              <p>{description}</p>
-              <ArrowLink className="arrow-link" />
-            </div>
-          </a>
-        </Link>
+        <a href={href} target="_blank" rel="noreferrer noopener">
+          <div className="header">
+            <Image
+              alt={`${title} logo`}
+              {...logo}
+              style={{ maxWidth: "100%", height: "auto" }}
+            />
+          </div>
+        </a>
+        <a href={href} target="_blank" rel="noreferrer noopener">
+          <div className="content">
+            <p>{description}</p>
+            <ArrowLink className="arrow-link" />
+          </div>
+        </a>
       </div>
 
       <style jsx>{`

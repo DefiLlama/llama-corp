@@ -1,9 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  // `next export` doesn't support the default image optimizer
+  // static site: `next build` writes ./out
+  output: "export",
+  // a static export has no image optimization server
   images: {
-    loader: "custom",
+    unoptimized: true,
   },
 }
 

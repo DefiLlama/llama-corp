@@ -5,7 +5,8 @@ Built with NextJS
 ## Development
 
 ```bash
-yarn dev
+pnpm install
+pnpm dev
 ```
 
 ## Update data
@@ -19,6 +20,6 @@ and deploy the project
 ## Deployment
 
 ```bash
-yarn build
-netlify deploy
+docker build -t llama-corp .
+docker run -p 8080:80 llama-corp
 ```

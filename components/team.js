@@ -1,7 +1,5 @@
 import { useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
-import imageLoader from "./imageLoader";
 import projects, { projectById } from "../data/projects";
 import { Twitter, Telegram, Github } from "./icons";
 
@@ -32,7 +30,13 @@ function Card({ name, role, img, twitter, github, telegram, projects }) {
     <>
       <div className="container">
         <div className="img-container">
-          <Image loader={imageLoader} alt={name} src={img} layout="fill" objectFit="cover" />
+          <Image
+            alt={name}
+            src={img}
+            fill
+            sizes="200px"
+            style={{ objectFit: "cover" }}
+          />
         </div>
 
         <div className="col">
@@ -51,11 +55,15 @@ function Card({ name, role, img, twitter, github, telegram, projects }) {
 
           <div className="row-social">
             {mediaLinks.map(({ Icon, href }, idx) => (
-              <Link key={`mediaLink__${idx}`} href={href}>
-                <a target="_blank" rel="noreferrer noopener" className="link">
-                  <Icon size={14} />
-                </a>
-              </Link>
+              <a
+                key={`mediaLink__${idx}`}
+                href={href}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="link"
+              >
+                <Icon size={14} />
+              </a>
             ))}
           </div>
         </div>

@@ -29,9 +29,7 @@ export function PageWrapper({ seo, children }) {
           <div className="hero-container">
             <div className="hero">
               <Link href="/">
-                <a>
-                  <Logo className="logo" />
-                </a>
+                <Logo className="logo" />
               </Link>
 
               <h1>

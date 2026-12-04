@@ -5,16 +5,14 @@ function Card({ slug, title, description }) {
   return (
     <>
       <Link href={`/jobs/${slug}`}>
-        <a>
-          <div className="container">
-            <div>
-              <p className="title">{title}</p>
-              <p className="description">{description}</p>
-            </div>
-
-            <ArrowLink />
+        <div className="container">
+          <div>
+            <p className="title">{title}</p>
+            <p className="description">{description}</p>
           </div>
-        </a>
+
+          <ArrowLink />
+        </div>
       </Link>
 
       <style jsx>{`

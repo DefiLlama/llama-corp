@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Logo, Discord, Twitter, Telegram, Github } from "./icons";
 
 const mediaLinks = [
@@ -18,11 +17,14 @@ export default function Footer() {
 
           <div className="icons">
             {mediaLinks.map(({ Icon, href }, idx) => (
-              <Link key={`mediaLink__${idx}`} href={href}>
-                <a target="_blank">
-                  <Icon size={24} />
-                </a>
-              </Link>
+              <a
+                key={`mediaLink__${idx}`}
+                href={href}
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                <Icon size={24} />
+              </a>
             ))}
           </div>
 

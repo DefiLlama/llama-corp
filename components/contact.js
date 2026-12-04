@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight } from "./icons";
 
 export default function Contact() {
@@ -10,16 +9,14 @@ export default function Contact() {
           contact@llama-corp.com
         </p>
 
-        <Link href="mailto: contact@llama-corp.com">
-          <a>
-            <p className="email">
-              email us
-              <span>
-                <ArrowRight width={18} height={14} />
-              </span>
-            </p>
-          </a>
-        </Link>
+        <a href="mailto:contact@llama-corp.com">
+          <p className="email">
+            email us
+            <span>
+              <ArrowRight width={18} height={14} />
+            </span>
+          </p>
+        </a>
       </div>
 
       <style jsx>{`
